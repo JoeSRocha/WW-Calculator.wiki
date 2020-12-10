@@ -17,3 +17,7 @@ Free for 500 requests per month.
 NFL, NBA, UFC, Schedules, event changes, Odds history.
 Supports Javascript API calls
 $25 for 50 daily calls , $50 for 100 daily calls, $200 for 1000 calls + .2c for each additional
+- [Pinnacle API](https://pinnacleapi.github.io/linesapi#operation/Fixtures_Specials_Settled_V1_Get)
+NFL, NBA, MMA. Lines in dec. form e.g. 1.5 instead of +150 
+Supports Javascript API calls
+Free, "As-is"
